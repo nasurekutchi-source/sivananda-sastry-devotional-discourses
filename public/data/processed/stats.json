@@ -1,11 +1,11 @@
 {
-  "totalVideos": 11744,
+  "totalVideos": 11779,
   "totalCategories": 5,
   "totalSubcategories": 57,
   "languageCounts": {
-    "english": 10731,
-    "telugu": 996,
+    "english": 10759,
+    "telugu": 1003,
     "mixed": 17
   },
-  "lastUpdated": "2026-11-22"
+  "lastUpdated": "2026-11-29"
 }

@@ -1,11 +1,11 @@
 {
-  "totalVideos": 11744,
+  "totalVideos": 11779,
   "categories": [
     {
       "id": "srimadbhagavatam",
       "name": "Srimadbhagavatam",
       "icon": "📖",
-      "videoCount": 2966,
+      "videoCount": 2973,
       "subcategories": [
         {
           "id": "prathama-skandha",
@@ -45,7 +45,7 @@
         {
           "id": "dashama-skandha",
           "name": "Dashama Skandha",
-          "videoCount": 284
+          "videoCount": 290
         },
         {
           "id": "dvadasha-skandha",
@@ -55,7 +55,7 @@
         {
           "id": "general",
           "name": "General",
-          "videoCount": 1679
+          "videoCount": 1680
         }
       ]
     },
@@ -63,7 +63,7 @@
       "id": "ramayanam",
       "name": "Ramayanam",
       "icon": "🏹",
-      "videoCount": 2496,
+      "videoCount": 2503,
       "subcategories": [
         {
           "id": "bala-kanda",
@@ -73,7 +73,7 @@
         {
           "id": "ayodhya-kanda",
           "name": "Ayodhya Kanda",
-          "videoCount": 252
+          "videoCount": 258
         },
         {
           "id": "aranya-kanda",
@@ -98,7 +98,7 @@
         {
           "id": "general",
           "name": "General",
-          "videoCount": 1213
+          "videoCount": 1214
         }
       ]
     },
@@ -106,12 +106,12 @@
       "id": "mahabharatam",
       "name": "Mahabharatam",
       "icon": "⚔️",
-      "videoCount": 3366,
+      "videoCount": 3380,
       "subcategories": [
         {
           "id": "adi-parva",
           "name": "Adi Parva",
-          "videoCount": 419
+          "videoCount": 425
         },
         {
           "id": "sabha-parva",
@@ -156,7 +156,7 @@
         {
           "id": "shanti-parva",
           "name": "Shanti Parva",
-          "videoCount": 733
+          "videoCount": 740
         },
         {
           "id": "svargarohana-parva",
@@ -166,7 +166,7 @@
         {
           "id": "general",
           "name": "General",
-          "videoCount": 1660
+          "videoCount": 1661
         }
       ]
     },
@@ -202,7 +202,7 @@
       "id": "spiritual-discourses",
       "name": "Spiritual Discourses",
       "icon": "🙏",
-      "videoCount": 2205,
+      "videoCount": 2212,
       "subcategories": [
         {
           "id": "untitled-discourses",
@@ -227,7 +227,7 @@
         {
           "id": "other-discourses",
           "name": "Other Discourses",
-          "videoCount": 203
+          "videoCount": 210
         },
         {
           "id": "magha-puranam",
