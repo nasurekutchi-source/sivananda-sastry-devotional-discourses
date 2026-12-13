@@ -1,11 +1,11 @@
 {
-  "totalVideos": 11816,
+  "totalVideos": 11841,
   "categories": [
     {
       "id": "srimadbhagavatam",
       "name": "Srimadbhagavatam",
       "icon": "📖",
-      "videoCount": 2981,
+      "videoCount": 2986,
       "subcategories": [
         {
           "id": "prathama-skandha",
@@ -45,7 +45,7 @@
         {
           "id": "dashama-skandha",
           "name": "Dashama Skandha",
-          "videoCount": 296
+          "videoCount": 301
         },
         {
           "id": "dvadasha-skandha",
@@ -63,7 +63,7 @@
       "id": "ramayanam",
       "name": "Ramayanam",
       "icon": "🏹",
-      "videoCount": 2511,
+      "videoCount": 2516,
       "subcategories": [
         {
           "id": "bala-kanda",
@@ -73,7 +73,7 @@
         {
           "id": "ayodhya-kanda",
           "name": "Ayodhya Kanda",
-          "videoCount": 265
+          "videoCount": 270
         },
         {
           "id": "aranya-kanda",
@@ -106,12 +106,12 @@
       "id": "mahabharatam",
       "name": "Mahabharatam",
       "icon": "⚔️",
-      "videoCount": 3395,
+      "videoCount": 3407,
       "subcategories": [
         {
           "id": "adi-parva",
           "name": "Adi Parva",
-          "videoCount": 433
+          "videoCount": 438
         },
         {
           "id": "sabha-parva",
@@ -156,7 +156,7 @@
         {
           "id": "shanti-parva",
           "name": "Shanti Parva",
-          "videoCount": 747
+          "videoCount": 754
         },
         {
           "id": "svargarohana-parva",
@@ -202,7 +202,7 @@
       "id": "spiritual-discourses",
       "name": "Spiritual Discourses",
       "icon": "🙏",
-      "videoCount": 2218,
+      "videoCount": 2221,
       "subcategories": [
         {
           "id": "untitled-discourses",
@@ -280,6 +280,11 @@
           "videoCount": 8
         },
         {
+          "id": "kaartheeka-puranam",
+          "name": "Kaartheeka puranam",
+          "videoCount": 6
+        },
+        {
           "id": "8-2022",
           "name": "8 జనవరి, 2022",
           "videoCount": 5
@@ -312,11 +317,6 @@
         {
           "id": "dhanurmasavratam",
           "name": "Dhanurmasavratam",
-          "videoCount": 3
-        },
-        {
-          "id": "kaartheeka-puranam",
-          "name": "Kaartheeka puranam",
           "videoCount": 3
         },
         {
