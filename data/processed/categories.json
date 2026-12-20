@@ -1,11 +1,11 @@
 {
-  "totalVideos": 11841,
+  "totalVideos": 11873,
   "categories": [
     {
       "id": "srimadbhagavatam",
       "name": "Srimadbhagavatam",
       "icon": "📖",
-      "videoCount": 2986,
+      "videoCount": 2992,
       "subcategories": [
         {
           "id": "prathama-skandha",
@@ -45,7 +45,7 @@
         {
           "id": "dashama-skandha",
           "name": "Dashama Skandha",
-          "videoCount": 301
+          "videoCount": 307
         },
         {
           "id": "dvadasha-skandha",
@@ -63,7 +63,7 @@
       "id": "ramayanam",
       "name": "Ramayanam",
       "icon": "🏹",
-      "videoCount": 2516,
+      "videoCount": 2522,
       "subcategories": [
         {
           "id": "bala-kanda",
@@ -73,7 +73,7 @@
         {
           "id": "ayodhya-kanda",
           "name": "Ayodhya Kanda",
-          "videoCount": 270
+          "videoCount": 276
         },
         {
           "id": "aranya-kanda",
@@ -106,17 +106,17 @@
       "id": "mahabharatam",
       "name": "Mahabharatam",
       "icon": "⚔️",
-      "videoCount": 3407,
+      "videoCount": 3420,
       "subcategories": [
         {
           "id": "adi-parva",
           "name": "Adi Parva",
-          "videoCount": 438
+          "videoCount": 439
         },
         {
           "id": "sabha-parva",
           "name": "Sabha Parva",
-          "videoCount": 84
+          "videoCount": 89
         },
         {
           "id": "vana-parva",
@@ -156,7 +156,7 @@
         {
           "id": "shanti-parva",
           "name": "Shanti Parva",
-          "videoCount": 754
+          "videoCount": 759
         },
         {
           "id": "svargarohana-parva",
@@ -166,7 +166,7 @@
         {
           "id": "general",
           "name": "General",
-          "videoCount": 1661
+          "videoCount": 1663
         }
       ]
     },
@@ -202,7 +202,7 @@
       "id": "spiritual-discourses",
       "name": "Spiritual Discourses",
       "icon": "🙏",
-      "videoCount": 2221,
+      "videoCount": 2228,
       "subcategories": [
         {
           "id": "untitled-discourses",
@@ -217,7 +217,7 @@
         {
           "id": "thiruppavai",
           "name": "Thiruppavai",
-          "videoCount": 258
+          "videoCount": 264
         },
         {
           "id": "radiogeetham",
@@ -227,7 +227,7 @@
         {
           "id": "other-discourses",
           "name": "Other Discourses",
-          "videoCount": 212
+          "videoCount": 213
         },
         {
           "id": "magha-puranam",
